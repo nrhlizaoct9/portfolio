@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nurhaliza Octaviani - Portfolio</title>
+    <meta name="description" content="Portofolio Nurhaliza Octaviani, mahasiswa Teknik Informatika (IPK 3.86) yang membangun aplikasi web full-stack dengan Laravel dan menganalisis data dengan Power BI &amp; Python." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nurhaliza Octaviani · Portofolio" />
+    <meta property="og:description" content="Full-Stack Developer &amp; Data Analyst. Lihat proyek, sertifikat, dan pengalaman saya." />
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/devicon.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="stylesheet" href="intro.css" />
+</head>
+<body>
+    <script src="intro.js"></script>
+    <!-- ===== DECORATIVE BACKGROUND SHAPES ===== -->
+    <div class="bg-shapes" aria-hidden="true">
+        <div class="shape-blob" style="top:10%;left:-10%;width:500px;height:500px;background:#c44536;"></div>
+        <div class="shape-blob" style="bottom:20%;right:-5%;width:400px;height:400px;background:#d97a5e;"></div>
+    </div>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="nav-logo-mark">MY</span>
+                <span class="nav-logo-text">Portfolio</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#education">Pendidikan</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#experience">Pengalaman</a></li>
+                <li><a href="#certifications">Sertifikat</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#contact" class="nav-cta">Hubungi</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Halo, Saya <br /><span class="highlight">Nurhaliza Octaviani</span></h1>
+                    <div class="hero-typing">
+                        <span id="typedText"></span><span class="cursor"></span>
+                    </div>
+                    <p class="hero-desc">
+                        Mahasiswa Teknik Informatika semester 7 dengan IPK 3.86 
+                        yang berpengalaman mengembangkan solusi digital melalui 
+                        pengembangan aplikasi web, analisis data, desain UI/UX, 
+                        serta analisis sistem. Saat ini juga memperdalam Mobile Development, Computer Network, 
+                        Cybersecurity, Cloud Computing, Artificial Intelligence, dan pengembangan 
+                        sistem berbasis IoT untuk menciptakan teknologi yang aman, cerdas, dan berdampak.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Hubungi Saya
+                        </a>
+                        <a href="#projects" class="btn-secondary">
+                            <i class="fas fa-folder-open"></i> Lihat Proyek
+                        </a>
+                        <!-- <a href="cv/Nurhaliza_Octaviani_CV.pdf" class="btn-secondary" download>
+                            <i class="fas fa-download"></i> Unduh CV
+                        </a> -->
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="avatar-wrapper">
+                        <span class="avatar-ring"></span>
+                        <span class="avatar-ring"></span>
+
+                        <div class="hero-avatar">
+                            <div class="inner">
+                                <img src="image/Nurhaliza.png" alt="Nurhaliza Octaviani" />
+                            </div>
+                        </div>
+
+                        <div class="hero-contact-panel">
+                            <a href="https://www.linkedin.com/in/nurhaliza-octaviani-a28663374" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/nrhlizaoct9" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://www.credly.com/users/nurhaliza-octaviani" aria-label="Credly"><img src="https://cdn.simpleicons.org/credly/3D3531" alt="" width="16" height="16" /></a>
+                            <a href="https://mail.google.com/mail/?view=cm&to=nurhalizaoct09@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        </div>
+
+                        <span class="deco-dot deco-dot-1"></span>
+                        <span class="deco-dot deco-dot-2"></span>
+                        <span class="deco-dot deco-dot-3"></span>
+                        <span class="deco-dot deco-dot-4"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Tentang Saya</span>
+                <h2 class="section-title">Sekilas <span class="highlight">Profil</span></h2>
+                <div class="deco-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        Mahasiswa Teknik Informatika semester 7 dengan IPK 3.86 di Institut Digital 
+                        Ekonomi LPKIA yang memiliki ketertarikan pada pengembangan teknologi dan 
+                        inovasi digital. Berpengalaman mengembangkan solusi digital mulai dari analisis 
+                        kebutuhan, perancangan pengalaman pengguna, hingga pengembangan aplikasi web. 
+                        Memiliki pengalaman sebagai Full-Stack Developer dalam membangun 
+                        aplikasi web, menerapkan praktik Software Engineering untuk menghasilkan sistem 
+                        yang terstruktur, mudah dipelihara, dan scalable, melakukan identifikasi kebutuhan 
+                        bisnis serta merancang solusi sebagai System Analyst, menganalisis dan 
+                        memvisualisasikan data menggunakan Microsoft Excel, Power BI, Google Colab, dan Python sebagai Data 
+                        Analyst, serta mendesain antarmuka yang berorientasi pada pengalaman pengguna 
+                        melalui Figma sebagai UI/UX Designer. Saat ini juga aktif memperdalam Mobile Development, Artificial 
+                        Intelligence (AI), Computer Network, Cybersecurity, Cloud Computing, dan Internet of Things (IoT) sebagai bagian dari 
+                        pengembangan kompetensi di bidang teknologi. Selain itu, aktif berkontribusi 
+                        dalam organisasi mahasiswa seperti HMIF dan HIPMI PT LPKIA, yang mengembangkan 
+                        kemampuan leadership, project management, administration, financial administration, 
+                        dan team collaboration melalui pengelolaan program kerja serta koordinasi tim.
+                    </p>
+                    <p>
+                        Dikenal sebagai pribadi yang cepat beradaptasi, memiliki kemampuan problem solving, teliti terhadap detail, 
+                        berorientasi pada tujuan, cepat belajar, serta mampu bekerja secara kolaboratif maupun mandiri untuk 
+                        menghasilkan solusi teknologi yang bernilai. Siap juga membawa nilai tambah bagi perusahaan melalui dedikasi 
+                        dan keterampilan yang terus dikembangkan.
+                    </p>
+                </div>
+                <div class="about-side reveal">
+                    <div class="card">
+                        <h4><i class="fas fa-graduation-cap"></i> Pendidikan</h4>
+                        <p><strong>S1 Teknik Informatika</strong> | Institut Digital Ekonomi LPKIA</p>
+                        <div class="meta">2023-Sekarang | IPK 3.86/4.00</div>
+                        <p style="margin-top:12px;"><strong>IPA</strong> | SMA Negeri 5 Cimahi</p>
+                        <div class="meta">2019-2022 | Rata-rata akhir 86.25</div>
+                    </div>
+                    <div class="card">
+                        <h4><i class="fas fa-bolt"></i> Minat</h4>
+
+                        <!-- Kelompok Teknis -->
+                        <div style="margin-top: 14px; margin-bottom: 6px; display: flex; align-items: center; gap: 12px;">
+                            <span style="font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent-1);">
+                                <i class="fas fa-code" style="font-size: 0.75rem; margin-right: 4px;"></i> Teknis
+                            </span>
+                            <span style="flex: 1; height: 1px; background: rgba(196,69,54,0.12);"></span>
+                        </div>
+                        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">System Analysis</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">UI/UX Design</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Software Engineering</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Web Development</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Data Analytics</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Artificial Intelligence</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Computer Network</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Cybersecurity</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Cloud Computing</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Internet of Things (IoT)</span>
+                        </div>
+
+                        <!-- Kelompok Profesional -->
+                        <div style="margin-top: 18px; margin-bottom: 6px; display: flex; align-items: center; gap: 12px;">
+                            <span style="font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent-1);">
+                                <i class="fas fa-briefcase" style="font-size: 0.75rem; margin-right: 4px;"></i> Profesional
+                            </span>
+                            <span style="flex: 1; height: 1px; background: rgba(196,69,54,0.12);"></span>
+                        </div>
+                        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Leadership</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Project Management</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Administration</span>
+                            <span style="padding:4px 16px;border-radius:50px;background:rgba(196,69,54,0.06);border:1px solid rgba(196,69,54,0.08);font-size:0.8rem;">Financial Management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section" id="education" style="padding-top:0;">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Riwayat</span>
+                <h2 class="section-title">Pendidikan <span class="highlight">Formal</span></h2>
+                <div class="deco-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="date">2023 - Sekarang</div>
+                    <h3>Institut Digital Ekonomi LPKIA Bandung</h3>
+                    <div class="sub">S1 Teknik Informatika</div>
+                    <div class="desc">
+                        <strong>IPK: 3.86/4.00</strong> — Berfokus pada pengembangan perangkat lunak, 
+                        analisis sistem, pengelolaan data, desain pengalaman pengguna (UI/UX), Jaringan Komputer dan Keamanannya, Cloud Computing, IoT, serta 
+                        Artificial Intelligence (AI). Aktif dalam berbagai proyek praktikum serta kegiatan organisasi mahasiswa.
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="date">2019 - 2022</div>
+                    <h3>SMA Negeri 5 Cimahi</h3>
+                    <div class="sub">Jurusan Ilmu Pengetahuan Alam</div>
+                    <div class="desc">
+                        <strong>Nilai Rata-rata Akhir: 86.25/100</strong> — Aktif dalam kegiatan
+                        ekstrakurikuler PMR sebagai Sekretaris.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects" style="padding-top:0;">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Portofolio</span>
+                <h2 class="section-title">Proyek <span class="highlight">Unggulan</span></h2>
+                <p class="section-subtitle">Beberapa karya yang telah saya kembangkan selama masa studi dan magang, mulai dari aplikasi web, analisis data, jaringan, IoT, hingga desain UI/UX.</p>
+                <div class="deco-line"></div>
+            </div>
+            <div class="projects-grid">
+
+                <!-- 1. BIMMERWORKS -->
+                <div class="project-card reveal">
+                    <div class="icon"><i class="fas fa-car"></i></div>
+                    <h3>BMW-SYS · Bimmerworks Garage</h3>
+                    <div class="tech">
+                        <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Tailwind CSS</span><span>JavaScript</span>
+                    </div>
+                    <p>Sistem Informasi Manajemen Penjualan Suku Cadang &amp; Servis berbasis web. Dikembangkan selama magang di Bimmerworks Garage.</p>
+                    <ul>
+                        <li>Analisis kebutuhan &amp; pemetaan proses bisnis bengkel</li>
+                        <li>Perancangan arsitektur, UML, dan mock-up UI</li>
+                        <li>Fitur: data master, stok, transaksi, keuangan, pelaporan</li>
+                        <li>Pengujian fungsional untuk kesesuaian operasional</li>
+                    </ul>
+                    <div class="project-links">
+                        <button type="button" class="proj-btn"
+                            data-certificates="image/bimmerworks/1.jpg|image/bimmerworks/2.jpg|image/bimmerworks/3.jpg|image/bimmerworks/4.jpg|image/bimmerworks/5.jpg|image/bimmerworks/6.jpg|image/bimmerworks/7.jpg|image/bimmerworks/8.jpg|image/bimmerworks/9.jpg|image/bimmerworks/10.jpg|image/bimmerworks/11.jpg|image/bimmerworks/12.jpg|image/bimmerworks/13.jpg|image/bimmerworks/14.jpg"
+                            data-certificate-title="BMW-SYS · Bimmerworks Garage"><i class="fas fa-images"></i> Lihat Hasil</button>
+                    </div>
+                </div>
+
+                <!-- 2. POSHEALTH -->
+                <div class="project-card reveal">
+                    <div class="icon"><i class="fas fa-heartbeat"></i></div>
+                    <h3>PosHealth</h3>
+                    <div class="tech">
+                        <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Tailwind CSS</span><span>JavaScript</span>
+                    </div>
+                    <p>Sistem Informasi Layanan Posyandu berbasis web untuk memudahkan pengelolaan jadwal dan pelaporan.</p>
+                    <ul>
+                        <li>Skema basis data &amp; autentikasi admin &amp; tenaga kesehatan</li>
+                        <li>Penjadwalan dengan status dinamis &amp; penghapusan otomatis</li>
+                        <li>Notifikasi email &amp; WhatsApp untuk jadwal Posyandu</li>
+                        <li>Laporan unduh untuk puskesmas dengan kompilasi data otomatis</li>
+                    </ul>
+                    <div class="project-links">
+                        <button type="button" class="proj-btn"
+                            data-certificates="image/poshealth/1.png|image/poshealth/2.png|image/poshealth/3.png|image/poshealth/4.jpeg|image/poshealth/5.png|image/poshealth/6.png|image/poshealth/7.png|image/poshealth/8.png|image/poshealth/9.png|image/poshealth/10.png|image/poshealth/11.jpeg|image/poshealth/12.png|image/poshealth/13.png"
+                            data-certificate-title="PosHealth"><i class="fas fa-images"></i> Lihat Hasil</button>
+                    </div>
+                </div>
+
+                <!-- 3. NETFLIX DATA -->
+                <div class="project-card reveal">
+                    <div class="icon"><i class="fas fa-film"></i></div>
+                    <h3>Evolusi Film Netflix</h3>
+                    <div class="tech">
+                        <span>Power BI</span><span>Data Analysis</span><span>Data Visualization</span>
+                    </div>
+                    <p>Dashboard analisis evolusi film di Netflix: tren jumlah film per tahun, perkembangan rata-rata rating IMDb, serta perbandingan kuantitas dan kualitas antargenre.</p>
+                    <ul>
+                        <li>Tren produksi film per tahun vs rata-rata rating IMDb</li>
+                        <li>Analisis genre: jumlah film vs rating rata-rata</li>
+                        <li>KPI rata-rata rating (7,21) dengan garis acuan pada grafik tren</li>
+                        <li>Insight tertulis di setiap visualisasi</li>
+                    </ul>
+                    <div class="project-links">
+                        <button type="button" class="proj-btn"
+                            data-certificates="image/evolusi_film_netflix/1.png|image/evolusi_film_netflix/2.png"
+                            data-certificate-title="Dashboard Evolusi Film Netflix"><i class="fas fa-chart-bar"></i> Lihat Hasil</button>
+                    </div>
+                </div>
+
+                <!-- 4. ANALYTICS HUB -->
+                <div class="project-card reveal">
+                    <div class="icon"><i class="fas fa-cubes"></i></div>
+                    <h3>Analytics Hub</h3>
+                    <div class="tech">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Chart.js</span><span>OLAP</span>
+                    </div>
+                    <p>Aplikasi dashboard analitik buatan sendiri dengan konsep seperti Power BI dan menerapkan operasi OLAP.</p>
+                    <ul>
+                        <li>Operasi OLAP: pivot, drill-down, slice &amp; dice</li>
+                        <li>Visualisasi interaktif dengan Chart.js &amp; kartu KPI</li>
+                        <li>Impor data CSV (dataset Kaggle)</li>
+                    </ul>
+                    <div class="project-links">
+                        <button type="button" class="proj-btn"
+                            data-certificates="image/analyticshub/1.png|image/analyticshub/2.png|image/analyticshub/3.png|image/analyticshub/4.png|image/analyticshub/5.png|image/analyticshub/6.png|image/analyticshub/7.png|image/analyticshub/8.png"
+                            data-certificate-title="Analytics Hub"><i class="fas fa-images"></i> Lihat Hasil</button>
+                    </div>
+                </div>
+
+                <!-- 5. BAHASA DATA -->
+                <div class="project-card reveal">
+                    <div class="icon"><i class="fas fa-language"></i></div>
+                    <h3>Analisis Data Learning Language Fluency</h3>
+                    <div class="tech">
+                        <span>Python</span><span>Google Colab</span><span>Data Mining</span><span>Kaggle</span>
+                    </div>
+                    <p>Analisis data mining tentang faktor yang memengaruhi pembelajar bahasa hingga mencapai kefasihan, disajikan dalam presentasi dan notebook analisis.</p>
+                    <ul>
+                        <li>Eksplorasi &amp; pembersihan dataset pembelajaran bahasa</li>
+                        <li>Analisis faktor pembeda pembelajar yang mencapai fluency</li>
+                        <li>Penyajian hasil dalam presentasi 10 slide</li>
+                    </ul>
+                    <div class="project-links">
+                        <button type="button" class="proj-btn"
+                            data-certificate="image/data_learning_language_fluency/Living Case Presentation - Language Learning Fluency Data.pdf"
+                            data-certificate-title="Analisis Data Learning Language Fluency"><i class="fas fa-file-powerpoint"></i> Lihat Presentasi</button>
+                    </div>
+                </div>
+
+                <!-- 6. UI/UX FRESHWASH -->
+                <div class="project-card reveal">
+                    <div class="icon"><i class="fas fa-pen-nib"></i></div>
+                    <h3>Desain UI/UX FreshWash</h3>
+                    <span class="project-note">Proyek Kelompok</span>
+                    <div class="tech">
+                        <span>Figma</span><span>Wireframing</span><span>Prototyping</span><span>UI Design</span>
+                    </div>
+                    <p>Perancangan antarmuka aplikasi layanan laundry FreshWash, dari riset kebutuhan pengguna, wireframe, hingga prototype interaktif.</p>
+                    <ul>
+                        <li>Perancangan alur pengguna &amp; wireframe</li>
+                        <li>Desain antarmuka beresolusi tinggi di Figma</li>
+                        <li>Prototype interaktif yang bisa dicoba langsung</li>
+                    </ul>
+                    <div class="project-links">
+                        <button type="button" class="proj-btn"
+                            data-certificate="image/freshwash/PERANCANGAN-ANTARMUKA-APLIKASI-FRESHWASH.pdf"
+                            data-certificate-title="UI/UX FreshWash"><i class="fas fa-file-alt"></i> Lihat Laporan</button>
+                        <a href="https://www.figma.com/proto/47YqSXYWaNMFYJOuUBAtyI/TUGAS-PAMA?node-id=62-112&t=4fhVHFxmxsUITSQT-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=62%3A112" target="_blank" rel="noopener"><i class="fab fa-figma"></i> Buka Prototype</a>
+                    </div>
+                </div>
+
+                <!-- 7. EMBEDDED -->
+                <div class="project-card project-extra reveal">
+                    <div class="icon"><i class="fas fa-microchip"></i></div>
+                    <h3>Embedded System &amp; IoT</h3>
+                    <div class="tech">
+                        <span>ESP32</span><span>Wokwi</span><span>Relay</span><span>Servo</span><span>Antares</span><span>Ubidots</span>
+                    </div>
+                    <p>Kumpulan proyek sistem tertanam dan IoT: Smart Pet Feeder, kontrol relay, dan kontrol servo.</p>
+                    <ul>
+                        <li>Smart Pet Feeder berbasis ESP32</li>
+                        <li>Kontrol relay dan servo</li>
+                    </ul>
+                    <div class="project-links">
+                        <button type="button" class="proj-btn"
+                            data-certificates="image/embedded/antares smart pet feeder.mp4|image/embedded/ubidots relay.mp4|image/embedded/ubidots servo.mp4"
+                            data-certificate-titles="Antares Smart Pet Feeder|Ubidots Potensiometer Relay|Ubidots Potensiometer Servo"
+                            data-certificate-title="Embedded System &amp; IoT"><i class="fas fa-play"></i> Tonton Video</button>
+                    </div>
+                </div>
+
+                <!-- 8. JARINGAN -->
+                <div class="project-card project-extra reveal">
+                    <div class="icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Desain Topologi Jaringan &amp; Cybersecurity</h3>
+                    <div class="tech">
+                        <span>Cisco Packet Tracer</span><span>VLAN</span><span>NAT</span><span>ASA Firewall</span><span>VPN</span><span>IPsec VPN</span><span>AAA</span><span>HSRP</span>
+                    </div>
+                    <p>Perancangan dan konfigurasi topologi jaringan serta implementasi keamanan jaringan menggunakan Cisco Packet Tracer.</p>
+                    <ul>
+                        <li>Segmentasi jaringan dengan VLAN</li>
+                        <li>Konfigurasi NAT, ACL, ASA Firewall, dan DMZ</li>
+                        <li>Implementasi VPN, IPsec VPN, AAA, dan HSRP</li>
+                        <li>Simulasi topologi hotel, kampus, SOHO (Small Office Home), dan enterprise cybersecurity</li>
+                    </ul>
+                    <div class="project-links">
+                        <button type="button" class="proj-btn"
+                            data-certificates="image/topologi/enterprise cybersecurity.jpeg|image/topologi/hotel.png|image/topologi/kampus.png|image/topologi/kampus2.png|image/topologi/soho (small office home).png"
+                            data-certificate-titles="Enterprise Cybersecurity|Hotel|Kampus|Kampus 2|SOHO (Small Office Home)"
+                            data-certificate-title="Desain Topologi Jaringan &amp; Cybersecurity"><i class="fas fa-images"></i> Lihat Topologi</button>
+                    </div>
+                </div>
+
+                <!-- 9. TESTING WEB  -->
+                <div class="project-card project-extra reveal">
+                    <div class="icon"><i class="fas fa-vial"></i></div>
+                    <h3>Pengujian Aplikasi Web</h3>
+                    <span class="project-note">Proyek Kelompok</span>
+                    <div class="tech">
+                        <span>Blackbox Testing</span><span>Test Case Design</span><span>Bug Reporting</span>
+                    </div>
+                    <p>Laporan pengujian aplikasi web Pelaporan Temuan Kerusakan MOD D'Botanicayang mencakup perancangan test case, eksekusi pengujian, dan pelaporan bug.</p>
+                    <ul>
+                        <li>Perancangan skenario &amp; test case</li>
+                        <li>Eksekusi pengujian blackbox</li>
+                        <li>Pelaporan hasil dan temuan bug</li>
+                    </ul>
+                    <div class="project-links">
+                        <button type="button" class="proj-btn"
+                            data-certificate="image/SQA/TP1_MOD_DBotanica_TestPlan.pdf"
+                            data-certificate-title="Laporan Pengujian Aplikasi Web"><i class="fas fa-file-alt"></i> Lihat Laporan</button>
+                        <a href="https://docs.google.com/spreadsheets/d/1moaTR1Zs7B-PzONx7hOvUixdh4XbRkJs/edit?usp=sharing&ouid=118065903576435682153&rtpof=true&sd=true" download><i class="fas fa-table"></i> Spreadsheet Test Case</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="more-wrap"><button type="button" class="btn-secondary" data-more=".project-extra"><i class="fas fa-chevron-down"></i> Lihat semua proyek</button></div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section" id="experience" style="padding-top:0;">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Karir</span>
+                <h2 class="section-title">Pengalaman <span class="highlight">Kerja</span></h2>
+                <div class="deco-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="date">Agustus 2025 – September 2025</div>
+                    <h3>Full-Stack Developer Magang</h3>
+                    <div class="sub">Bimmerworks Garage · Cimahi</div>
+                    <div class="desc">
+                        Menganalisis kebutuhan sistem, merancang arsitektur &amp; basis data,
+                        mengembangkan modul inti dengan Laravel, PHP, Tailwind, JS &amp; MySQL.
+                        Mengimplementasikan fitur manajemen data master, stok, transaksi penjualan,
+                        keuangan, dan pelaporan. Melakukan pengujian fungsional dan meningkatkan efisiensi 
+                        alur kerja melalui sistem terstruktur. Berhasil membangun Sistem Informasi
+                        Manajemen Penjualan Suku Cadang dan Servis Berbasis Web (BMW-SYS) yang mendukung 
+                        digitalisasi proses operasional dan meningkatkan efisiensi pengelolaan data serta 
+                        alur kerja perusahaan.
+                    </div>
+                    <div class="tags">
+                        <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Tailwind CSS</span><span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="date">Oktober 2022 – Agustus 2023</div>
+                    <h3>Admin</h3>
+                    <div class="sub">Toko Sinar Mas Kosmetik · Cimahi</div>
+                    <div class="desc">
+                        Mengelola dan menginput barang masuk, mencatat data penjualan &amp; keuangan
+                        sebelum dan sesudah transaksi, serta memeriksa kondisi barang untuk
+                        memastikan kualitas. Berhasil menjaga akurasi pencatatan administrasi, 
+                        mendukung pengendalian stok, dan memperlancar operasional harian toko.
+                    </div>
+                    <div class="tags">
+                        <span>Administrasi</span><span>Sales & Inventory Management System</span><span>Microsoft Excel</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ORGANIZATIONS ===== -->
+    <section class="section" id="organizations" style="padding-top:0;">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Organisasi</span>
+                <h2 class="section-title">Pengalaman <span class="highlight">Organisasi</span></h2>
+                <div class="deco-line"></div>
+            </div>
+            <div class="org-grid">
+                <div class="org-card reveal">
+                    <div class="role">Koordinator Divisi</div>
+                    <h4>Akademik | Divisi Umum</h4>
+                    <div class="org-name">HMIF (Himpunan Mahasiswa Teknik Informatika) <br />2025–2026</div>
+                    <p>Memimpin perencanaan program akademik seperti workshop dan mentoring sebaya. Mengawasi dan mengoordinasikan tim untuk memastikan pelaksanaan inisiatif dukungan akademik berjalan efektif. Berkolaborasi dengan dosen, menginisiasi seminar teknis &amp; bootcamp coding untuk membangun budaya belajar berkelanjutan.
+                        Berhasil meningkatkan kualitas pelaksanaan program akademik serta membangun budaya belajar kolaboratif di lingkungan HMIF.
+                    </p>
+                </div>
+                <div class="org-card reveal">
+                    <div class="role">Staf Divisi</div>
+                    <h4>Unit Pengembangan Bisnis | Divisi Umum</h4>
+                    <div class="org-name">HIPMI PT (Himpunan Pengusaha Muda Indonesia Perguruan Tinggi) IDE LPKIA <br />2025–2026</div>
+                    <p>Berkontribusi dalam program kewirausahaan, menyelenggarakan seminar &amp; pameran, serta melakukan riset pasar dan analisis kompetitor untuk mendorong inovasi bisnis mahasiswa.
+                        Berhasil mendukung terselenggaranya berbagai program kewirausahaan serta menghasilkan rekomendasi yang membantu pengembangan kegiatan bisnis organisasi.
+                    </p>
+                </div>
+                <div class="org-card org-extra reveal">
+                    <div class="role">Staf Divisi</div>
+                    <h4>Divisi Publikasi, Dekorasi, dan Dokumentasi (PDD) | Kegiatan IF & SI DAY</h4>
+                    <div class="org-name">HMIF (Himpunan Mahasiswa Teknik Informatika) <br />2026</div>
+                    <p>
+                        Bertanggung jawab pada publikasi, dokumentasi, dan desain media promosi
+                        kegiatan untuk meningkatkan penyebaran informasi kepada peserta.
+                        Berhasil menghasilkan media publikasi yang informatif dan
+                        dokumentasi kegiatan yang mendukung penyelenggaraan acara.
+                    </p>
+                </div>
+                <div class="org-card reveal">
+                    <div class="role">Koordinator Divisi</div>
+                    <h4>Hubungan Masyarakat | Kegiatan Pelantikan Ketua Umum Baru 2025-2026 HIPMI PT LPKIA</h4>
+                    <div class="org-name">HIPMI PT (Himpunan Pengusaha Muda Indonesia Perguruan Tinggi) LPKIA <br />2025</div>
+                    <p>Memimpin divisi dalam perencanaan dan eksekusi strategi komunikasi, membangun hubungan dengan media, sponsor, pemangku kepentingan, serta
+                    berkolaborasi dengan mitra eksternal untuk mendukung kelancaran kegiatan
+                    dan memperkuat citra organisasi. Berhasil memperkuat koordinasi komunikasi eksternal, menjalin kemitraan yang mendukung pelaksanaan acara, serta meningkatkan citra profesional organisasi.</p>
+                </div>
+                <div class="org-card reveal">
+                    <div class="role">Sekretaris Inti</div>
+                    <h4>Sekretaris | Kegiatan Workshop Front-End Development</h4>
+                    <div class="org-name">HMIF (Himpunan Mahasiswa Teknik Informatika) <br />2025</div>
+                    <p>
+                        Bertanggung jawab menyusun administrasi kegiatan, surat-menyurat,
+                        notulensi rapat, dokumentasi, koordinasi antar panitia, serta lembar pertanggungjawaban.
+                        Berhasil memastikan seluruh administrasi kegiatan berjalan
+                        tertib sehingga mendukung kelancaran pelaksanaan workshop.
+                    </p>
+                </div>
+                <div class="org-card org-extra reveal">
+                    <div class="role">Staf Divisi</div>
+                    <h4>Divisi Acara | Kegiatan Camping Ceria</h4>
+                    <div class="org-name">HMIF (Himpunan Mahasiswa Teknik Informatika) <br />2025</div>
+                    <p>
+                        Menyusun konsep kegiatan, rundown acara, serta berkoordinasi dengan
+                        seluruh divisi dalam pelaksanaan kegiatan pengembangan kepemimpinan
+                        anggota baru HMIF.
+                        Berhasil menyelenggarakan kegiatan secara terstruktur serta
+                        mendukung pembentukan jiwa kepemimpinan peserta.
+                    </p>
+                </div>
+                <div class="org-card org-extra reveal">
+                    <div class="role">Staf Divisi</div>
+                    <h4>Divisi Konsumsi | Kegiatan Makrab (Masa Keakraban)</h4>
+                    <div class="org-name">HMIF (Himpunan Mahasiswa Teknik Informatika) <br />2025</div>
+                    <p>
+                        Mengelola kebutuhan konsumsi peserta dan panitia, melakukan koordinasi
+                        dengan vendor, serta memastikan distribusi konsumsi berjalan sesuai
+                        jadwal kegiatan.
+                        Berhasil memastikan seluruh kebutuhan konsumsi terpenuhi secara
+                        tepat waktu dan terorganisasi.
+                    </p>
+                </div>
+                <div class="org-card org-extra reveal">
+                    <div class="role">Staf Divisi</div>
+                    <h4>Divisi Acara | Kegiatan Split Prodi PKKMB</h4>
+                    <div class="org-name">HMIF (Himpunan Mahasiswa Teknik Informatika) <br />2025</div>
+                    <p>
+                        Berkontribusi dalam penyusunan konsep kegiatan, rundown acara, serta berkoordinasi dengan
+                        seluruh divisi dalam pelaksanaan kegiatan pengenalan
+                        Program Studi Informatika kepada mahasiswa baru.
+                        Berhasil mendukung kelancaran kegiatan orientasi sehingga
+                        mahasiswa baru memperoleh pemahaman mengenai lingkungan akademik dan
+                        organisasi program studi.
+                    </p>
+                </div>
+                <div class="org-card org-extra reveal">
+                    <div class="role">Sekretaris Divisi</div>
+                    <h4>Human Resources Management | Divisi Umum</h4>
+                    <div class="org-name">HIPMI PT (Himpunan Pengusaha Muda Indonesia Perguruan Tinggi) LPKIA <br />2024–2025</div>
+                    <p>
+                        Mengelola administrasi divisi, surat-menyurat, menyusun dokumen, mencatat hasil rapat, 
+                        membuat lembar pertanggungjawaban di setiap kegiatan divisi,
+                        serta membantu koordinasi internal Divisi Umum Human Resources Management.
+                        Berhasil meningkatkan efektivitas administrasi serta koordinasi
+                        antaranggota divisi.
+                    </p>
+                </div>
+                <div class="org-card org-extra reveal">
+                    <div class="role">Bendahara Inti</div>
+                    <h4>Bendahara Kelas | Divisi Umum</h4>
+                    <div class="org-name">Kelas 3IF-01 IDE LPKIA <br />2023-2025</div>
+                    <p>
+                        Mengelola pemasukan dan pengeluaran kas kelas, mencatat transaksi
+                        keuangan, serta menyusun laporan penggunaan dana secara transparan.
+                        Berhasil menjaga pengelolaan keuangan kelas secara tertib,
+                        transparan, dan akuntabel.
+                    </p>
+                </div>
+                <div class="org-card org-extra reveal">
+                    <div class="role">Sekretaris Umum</div>
+                    <h4>Sekretaris | Divisi Umum</h4>
+                    <div class="org-name">PMR (Palang Merah Remaja) <br />2019–2021</div>
+                    <p>
+                        Mengelola administrasi organisasi, menyusun notulensi rapat,
+                        surat-menyurat, dokumentasi kegiatan PMR, membuat lembar pertanggungjawaban di setiap kegiatan.
+                        Berhasil menjaga administrasi organisasi tetap tertata sehingga
+                        mendukung kelancaran seluruh kegiatan PMR.
+                    </p>
+                </div>              
+            </div>
+            <div class="more-wrap"><button type="button" class="btn-secondary" data-more=".org-extra"><i class="fas fa-chevron-down"></i> Lihat semua organisasi</button></div>
+        </div>
+    </section>
+
+    <!-- ===== TRAINING EXPERIENCE ===== -->
+    <section class="section" id="experience" style="padding-top:0;">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Pengembangan Kompetensi</span>
+                <h2 class="section-title">Pengalaman <span class="highlight">Pelatihan</span></h2>
+                <div class="deco-line"></div>
+                <p class="section-subtitle" style="text-align: justify;">
+                    Selain dua kursus bersertifikat Google Cloud di bawah, saya juga meraih skill
+                    badge terverifikasi Credly pada bidang layanan cloud, data engineering dan
+                    analytics, IAM dan keamanan, networking, container, monitoring, serta AI dan
+                    machine learning.
+                </p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="date">1 November 2026</div>
+                    <h3>HCIA-Security V4.0</h3>
+                    <div class="sub">Huawei Talent · Huawei</div>
+                    <div class="desc">
+                        Mempelajari konsep keamanan siber melalui HCIA-Security V4.0 dan
+                        menyelesaikan kuis pada setiap modul. Berhasil menyelesaikan ujian akhir
+                        dengan nilai 980/1000.
+                    </div>
+                    <div class="tags">
+                        <span>Cybersecurity</span><span>Network Security</span>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="date">30 Oktober 2026</div>
+                    <h3>Overview of AI</h3>
+                    <div class="sub">Huawei Talent · Huawei</div>
+                    <div class="desc">
+                        Mempelajari konsep dasar kecerdasan buatan melalui pelatihan Overview of AI
+                        dan menyelesaikan kuis pada setiap modul. Berhasil menyelesaikan ujian akhir
+                        dengan nilai 100/100.
+                    </div>
+                    <div class="tags">
+                        <span>Artificial Intelligence</span>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="date">29 Agustus 2026</div>
+                    <h3>Analyze Sentiment with Natural Language API</h3>
+                    <div class="sub">Google Cloud · Google Skills</div>
+                    <div class="desc">
+                        Mempelajari analisis sentimen teks menggunakan Natural Language API
+                        melalui kursus Google Cloud. Berhasil menyelesaikan kursus dan memperoleh
+                        sertifikat.
+                    </div>
+                    <div class="tags">
+                        <span>Natural Language API</span><span>Sentiment Analysis</span>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="date">26 Agustus 2026</div>
+                    <h3>Deploy and Secure Serverless APIs with API Gateway</h3>
+                    <div class="sub">Google Cloud · Google Skills</div>
+                    <div class="desc">
+                        Mempelajari proses deployment dan pengamanan serverless API menggunakan
+                        API Gateway melalui kursus Google Cloud. Berhasil menyelesaikan kursus
+                        dan memperoleh sertifikat.
+                    </div>
+                    <div class="tags">
+                        <span>API Gateway</span><span>Serverless APIs</span><span>Cloud Security</span>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="date">16 Juli 2024</div>
+                    <h3>Java Programming</h3>
+                    <div class="sub">Oracle</div>
+                    <div class="desc">
+                        Mengikuti Technical Training Program Oracle untuk mempelajari pemrograman
+                        Java, menyelesaikan kuis di setiap modul, dan menyelesaikan ujian akhir. Berhasil memperoleh nilai 96/100.
+                    </div>
+                    <div class="tags">
+                        <span>Java</span><span>Object-Oriented Programming</span>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="date">24–27 Juni 2024</div>
+                    <h3>Pelatihan Kewirausahaan bagi Wirausaha Baru se-Jawa Barat</h3>
+                    <div class="sub">UPTD P3W Jawa Barat</div>
+                    <div class="desc">
+                        Mengikuti pelatihan kewirausahaan bagi wirausaha baru se-Jawa Barat.
+                        Berhasil menyelesaikan pelatihan sebagai peserta dan memperoleh sertifikat.
+                    </div>
+                    <div class="tags">
+                        <span>Entrepreneurship</span><span>Business Development</span>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="date">5 Juni 2024</div>
+                    <h3>Microsoft Office Specialist: Excel Associate</h3>
+                    <div class="sub">Microsoft</div>
+                    <div class="desc">
+                        Mengikuti Excel Certification Bootcamp sebagai persiapan ujian MOS Excel
+                        Associate, kemudian menyelesaikan ujian sertifikasi. Berhasil memperoleh
+                        skor 900/1000.
+                    </div>
+                    <div class="tags">
+                        <span>Microsoft Excel</span><span>Data Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section class="section" id="certifications" style="padding-top:48px; padding-bottom:100px;">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Sertifikasi</span>
+                <h2 class="section-title">Sertifikat <span class="highlight">Kompetensi</span></h2>
+                <div class="deco-line"></div>
+            </div>
+            <div class="certs-grid">
+                <div class="cert-card reveal" data-certificate="image/Google CLoud - Analyze Sentiment with Natural Language API.pdf" data-certificate-title="Google Cloud: Analyze Sentiment">
+                    <div class="badge"><i class="fab fa-google"></i></div><h4>Google Cloud</h4><div class="score">Technology Learning Program</div><div class="date">Analyze Sentiment with Natural Language API</div>
+                </div>
+                <div class="cert-card reveal" data-certificate="image/Google Cloud - Deploy and Secure Serverless APIs with API Gateway.pdf" data-certificate-title="Google Cloud: API Gateway">
+                    <div class="badge"><i class="fab fa-google"></i></div><h4>Google Cloud</h4><div class="score">Technology Learning Program</div><div class="date">Deploy and Secure Serverless APIs with API Gateway</div>
+                </div>
+                <div class="cert-card reveal" data-certificate="image/Huawei - HCIA-Security V4.0 Course.pdf" data-certificate-title="Huawei HCIA-Security V4.0">
+                    <div class="badge"><i class="fas fa-shield-alt"></i></div><h4>Huawei</h4><div class="score">Technical Training Program - Final Exam: 980/1000</div><div class="date">HCIA-Security V4.0</div>
+                </div>
+                <div class="cert-card reveal" data-certificate="image/Huawei - Overview of AI.pdf" data-certificate-title="Huawei: Overview of AI">
+                    <div class="badge"><i class="fas fa-robot"></i></div><h4>Huawei</h4><div class="score">Technical Training Program - Final Exam: 100/100</div><div class="date">Overview of AI</div>
+                </div>
+                <div class="cert-card reveal" data-certificate="image/Java Programming.pdf" data-certificate-title="Java Programming">
+                    <div class="badge"><i class="fab fa-java"></i></div><h4>Oracle</h4><div class="score">Technical Training Program - Final Exam: 96/100</div><div class="date">Java Programming</div>
+                </div>
+                <div class="cert-card cert-extra reveal" data-certificate="image/Kegiatan Edukasi Literasi Keuangan BCA.pdf" data-certificate-title="Edukasi Literasi Keuangan BCA">
+                    <div class="badge"><i class="fas fa-wallet"></i></div><h4>Bakti BCA</h4><div class="score">Seminar</div><div class="date">Kegiatan Edukasi Literasi Keuangan</div>
+                </div>
+                <div class="cert-card reveal" data-certificates="image/MOS Excel.pdf|image/MOS Excel Score.pdf" data-certificate-title="Microsoft Office Specialist: Excel Associate">
+                    <div class="badge"><i class="fas fa-file-excel"></i></div><h4>Microsoft</h4><div class="score">Professional Certification Examination - Score: 900/1000</div><div class="date">Microsoft Office Specialist - Excel Associate</div>
+                </div>
+                <div class="cert-card cert-extra reveal" data-certificate="image/Pelantikan HIPMI 2023.png" data-certificate-title="Pelantikan HIPMI 2023">
+                    <div class="badge"><i class="fas fa-award"></i></div><h4>Himpunan Pengusaha Muda Indonesia</h4><div class="score">Pelantikan dan Seminar</div><div class="date">Pelantikan dan Seminar HIPMI (Sebagai Peserta dan Panitia)</div>
+                </div>
+                <div class="cert-card cert-extra reveal" data-certificate="image/Seminar Accounting Day.pdf" data-certificate-title="Seminar Accounting Day">
+                    <div class="badge"><i class="fas fa-chart-line"></i></div><h4>Himpunan Mahasiswa Prodi Akuntansi</h4><div class="score">Seminar</div><div class="date">Accounting Day</div>
+                </div>
+                <div class="cert-card cert-extra reveal" data-certificate="image/Seminar Penerapan Sistem Pemerintahan Berbasis Elektronik.jpg" data-certificate-title="Penerapan SPBE">
+                    <div class="badge"><i class="fas fa-landmark"></i></div><h4>Institut Digital Ekonomi LPKIA</h4><div class="score">Seminar</div><div class="date">Penerapan Sistem Pemerintahan Elektronik di Kabupaten Sumedang</div>
+                </div>
+                <div class="cert-card cert-extra reveal" data-certificate="image/Seminar Transformasi Pemrograman dengan AI.pdf" data-certificate-title="Transformasi Pemrograman dengan AI">
+                    <div class="badge"><i class="fas fa-code"></i></div><h4>Himpunan Mahasiswa Informatika</h4><div class="score">Seminar</div><div class="date">IF Day 2024 (Sebagai Peserta dan Panitia)</div>
+                </div>
+                <div class="cert-card cert-extra reveal" data-certificate="image/Sertifikat HR.pdf" data-certificate-title="Sertifikat HR">
+                    <div class="badge"><i class="fas fa-users"></i></div><h4>Institut Digital Ekonomi LPKIA</h4><div class="score">Human Relation</div><div class="date">Sertifikat Kehadiran 100%</div>
+                </div>
+                <div class="cert-card cert-extra reveal" data-certificate="image/Sertifikat IF DAY (Panitia) 2025.pdf" data-certificate-title="IF DAY 2025 - Panitia">
+                    <div class="badge"><i class="fas fa-calendar-check"></i></div><h4>Himpunan Mahasiswa Informatika</h4><div class="score">Seminar</div><div class="date">IF Day 2025 (Sebagai Panitia)</div>
+                </div>
+                <div class="cert-card cert-extra reveal" data-certificate="image/Sertifikat IF DAY (Peserta) 2025.pdf" data-certificate-title="IF DAY 2025 - Peserta">
+                    <div class="badge"><i class="fas fa-calendar-check"></i></div><h4>Himpunan Mahasiswa Informatika</h4><div class="score">Seminar</div><div class="date">IF Day 2025 (Sebagai Peserta)</div>
+                </div>
+                <div class="cert-card cert-extra reveal" data-certificate="image/Sertifikat Tantangan Talenta Digital di Era 5.pdf" data-certificate-title="Tantangan Talenta Digital Era 5">
+                    <div class="badge"><i class="fas fa-laptop-code"></i></div><h4>Institut Digital Ekonomi LPKIA</h4><div class="score">Seminar</div><div class="date">Tantangan Talenta Digital di Era 5.0</div>
+                </div>
+                <div class="cert-card reveal" data-certificate="image/Sertifikat WUB.pdf" data-certificate-title="Sertifikat WUB">
+                    <div class="badge"><i class="fas fa-certificate"></i></div><h4>UPTD P3W Jawa Barat</h4><div class="score">Training</div><div class="date">Pelatihan Kewirausahaan Bagi Wirausaha Baru se-Jawa Barat</div>
+                </div>
+                <div class="cert-card reveal" data-certificate="image/Workshop Data Science.pdf" data-certificate-title="Workshop Data Science">
+                    <div class="badge"><i class="fas fa-database"></i></div><h4>Data Science</h4><div class="score">Workshop</div><div class="date">Penerapan Data Science dalam Bisnis</div>
+                </div>
+                <div class="cert-card cert-extra reveal" data-certificate="image/Workshop Marketing ”Corporate Marketing Plan”.pdf" data-certificate-title="Workshop Corporate Marketing Plan">
+                    <div class="badge"><i class="fas fa-bullhorn"></i></div><h4>Kantor Jasa Akuntan Kasir CA BKP</h4><div class="score">Workshop</div><div class="date">Corporate Marketing Plan</div>
+                </div>
+                <div class="cert-card cert-extra reveal" data-certificate="image/Workshop MOS.jpg" data-certificate-title="Workshop MOS">
+                    <div class="badge"><i class="fas fa-file-excel"></i></div><h4>Himpunan Mahasiswa Administrasi Bisnis</h4><div class="score">Workshop</div><div class="date">Excel Certification Bootcamp: Preparing for the MOS Exam</div>
+                </div>
+            </div>
+            <div class="more-wrap"><button type="button" class="btn-secondary" data-more=".cert-extra"><i class="fas fa-chevron-down"></i> Lihat semua sertifikat</button></div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section" id="skills" style="padding-top:0;">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Keahlian</span>
+                <h2 class="section-title">Skill &amp; <span class="highlight">Kompetensi</span></h2>
+                <div class="deco-line"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- TECHNICAL SKILLS -->
+                <div class="skills-group reveal">
+                    <h4 class="skills-category-title">
+                        <i class="fas fa-code"></i> Technical Skills
+                    </h4>
+                    
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Programming Languages</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="devicon-php-plain colored"></i> PHP</span>
+                            <span class="skill-badge"><i class="devicon-java-plain colored"></i> Java</span>
+                            <span class="skill-badge"><i class="devicon-python-plain colored"></i> Python</span>
+                            <!-- <span class="skill-badge"><i class="devicon-go-plain colored"></i> Go</span> -->
+                            <span class="skill-badge"><i class="devicon-cplusplus-plain colored"></i> C++</span>
+                            <span class="skill-badge"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Frontend &amp; Styling</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="devicon-html5-plain colored"></i> HTML</span>
+                            <span class="skill-badge"><i class="devicon-css3-plain colored"></i> CSS</span>
+                            <span class="skill-badge"><i class="devicon-tailwindcss-original colored"></i> Tailwind CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Database &amp; Data Management</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="devicon-mysql-plain colored"></i> MySQL</span>
+                            <span class="skill-badge"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+                            <span class="skill-badge"><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
+                            <span class="skill-badge"><i class="devicon-redis-plain colored"></i> Redis</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Backend &amp; Framework</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="devicon-laravel-plain colored"></i> Laravel</span>
+                            <span class="skill-badge"><i class="fas fa-mobile-alt"></i> Framework7</span>
+                            <span class="skill-badge"><i class="fas fa-network-wired"></i> REST API</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Software Quality Assurance</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="fas fa-clipboard-check"></i> Blackbox Testing</span>
+                            <span class="skill-badge"><i class="fas fa-vial"></i> Test Case Design</span>
+                            <span class="skill-badge"><i class="fas fa-bug"></i> Bug Reporting</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Networking &amp; Cybersecurity</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="fas fa-project-diagram"></i> Cisco Packet Tracer</span>
+                            <span class="skill-badge"><i class="fas fa-network-wired"></i> Huawei eNSP</span>
+                            <span class="skill-badge"><i class="fas fa-sitemap"></i> Network Topology Design</span>
+                            <span class="skill-badge"><i class="fas fa-sliders-h"></i> Network &amp; Security Configuration</span>
+                            <!-- <span class="skill-badge"><i class="fas fa-shield-alt"></i> Network Security</span> -->
+                            <span class="skill-badge"><i class="fas fa-fire"></i> Firewall Configuration</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Embedded Systems &amp; IoT</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="fas fa-microchip"></i> ESP32</span>
+                            <span class="skill-badge"><i class="fas fa-vial"></i> Wokwi</span>
+                            <span class="skill-badge"><i class="fas fa-sync-alt"></i> IoT Simulation</span>
+                            <span class="skill-badge"><i class="fas fa-cloud"></i> Antares Platform</span>
+                            <span class="skill-badge"><i class="fas fa-cloud"></i> Ubidots Platform</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Cloud Platform &amp; Infrastructure</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="fab fa-google"></i> Google Cloud Platform (GCP)</span>
+                            <span class="skill-badge"><i class="fas fa-cloud"></i> Cloud Storage, Compute Engine &amp; Cloud Run</span>
+                            <span class="skill-badge"><i class="fas fa-database"></i> Cloud SQL &amp; BigQuery</span>
+                            <span class="skill-badge"><i class="fas fa-exchange-alt"></i> Pub/Sub</span>
+                            <span class="skill-badge"><i class="devicon-docker-plain colored"></i> Docker &amp; Kubernetes</span>
+                            <span class="skill-badge"><i class="fas fa-cubes"></i> Microservices &amp; Multi-cloud</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Data Engineering &amp; Business Intelligence</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="fas fa-project-diagram"></i> ETL &amp; Data Pipelines</span>
+                            <span class="skill-badge"><i class="fas fa-sync-alt"></i> Data Migration &amp; Streaming</span>
+                            <span class="skill-badge"><i class="fas fa-database"></i> Data Warehousing &amp; Data Lakes</span>
+                            <span class="skill-badge"><i class="fas fa-chart-bar"></i> Looker &amp; Business Intelligence</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Cloud Security, Networking &amp; Operations</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="fas fa-user-shield"></i> IAM &amp; Access Control</span>
+                            <span class="skill-badge"><i class="fas fa-shield-alt"></i> Cloud &amp; Data Security</span>
+                            <span class="skill-badge"><i class="fas fa-network-wired"></i> Cloud Networking &amp; Load Balancing</span>
+                            <span class="skill-badge"><i class="fas fa-chart-line"></i> Monitoring, Logging &amp; Prometheus</span>
+                            <span class="skill-badge"><i class="fas fa-rocket"></i> Continuous Delivery</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">AI &amp; Machine Learning</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="fas fa-brain"></i> Machine Learning &amp; Data Science</span>
+                            <span class="skill-badge"><i class="fas fa-language"></i> NLP &amp; Sentiment Analysis</span>
+                            <span class="skill-badge"><i class="fas fa-photo-video"></i> Image &amp; Speech Processing</span>
+                            <span class="skill-badge"><i class="fas fa-comments"></i> Dialogflow</span>
+                            <span class="skill-badge"><i class="fas fa-robot"></i> Gemini &amp; AI Agents</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Data Analytics &amp; Visualization</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="fas fa-file-excel"></i> Microsoft Excel</span>
+                            <span class="skill-badge"><i class="fas fa-chart-bar"></i> Power BI</span>
+                            <span class="skill-badge"><i class="fas fa-book"></i> Google Colab</span>
+                            <span class="skill-badge"><i class="fas fa-chart-line"></i> Data Analysis</span>
+                            <span class="skill-badge"><i class="fas fa-chart-pie"></i> Data Visualization</span>
+                            <span class="skill-badge"><i class="fas fa-chart-area"></i> Looker Studio</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">UI/UX &amp; Design</span>
+                        <div class="skill-tags">
+                            <span class="skill-badge"><i class="devicon-figma-plain colored"></i> Figma</span>
+                            <span class="skill-badge"><i class="fas fa-pen-nib"></i> UI Design</span>
+                            <span class="skill-badge"><i class="fas fa-pencil-ruler"></i> Wireframing</span>
+                            <span class="skill-badge"><i class="fas fa-drafting-compass"></i> Prototyping</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SOFT SKILLS & BAHASA -->
+                <div class="skills-group reveal">
+                    <h4 class="skills-category-title">
+                        <i class="fas fa-users"></i> Soft Skills & Bahasa
+                    </h4>
+                    
+                    <div class="skill-subgroup">
+                        <span class="subgroup-label">Professional Skills</span>
+                        <div class="skill-tags soft-skills">
+                            <span class="skill-badge"><i class="fas fa-clock"></i> Manajemen Waktu</span>
+                            <span class="skill-badge"><i class="fas fa-search"></i> Ketelitian</span>
+                            <span class="skill-badge"><i class="fas fa-lightbulb"></i> Problem Solving</span>
+                            <span class="skill-badge"><i class="fas fa-bolt"></i> Adaptasi Cepat</span>
+                            <span class="skill-badge"><i class="fas fa-book-reader"></i> Fast Learner</span>
+                            <span class="skill-badge"><i class="fas fa-handshake"></i> Kolaborasi</span>
+                            <span class="skill-badge"><i class="fas fa-comments"></i> Komunikasi</span>
+                            <span class="skill-badge"><i class="fas fa-crown"></i> Kepemimpinan</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-subgroup" style="margin-top: 30px;">
+                        <span class="subgroup-label">Bahasa</span>
+                        <div class="lang-progress-wrapper">
+                            <div class="lang-item">
+                                <div class="lang-header">
+                                    <span class="name">Bahasa Indonesia</span>
+                                    <span class="level">Native</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                            </div>
+                            <div class="lang-item">
+                                <div class="lang-header">
+                                    <span class="name">English</span>
+                                    <span class="level">Intermediate</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 65%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="section" id="contact" style="padding-top:0;">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Hubungi</span>
+                <h2 class="section-title">Mari <span class="highlight">Terhubung</span></h2>
+                <div class="deco-line"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info reveal">
+                    <h3>Kontak Saya</h3>
+                    <p>Saya selalu terbuka untuk peluang baru, diskusi teknologi, atau sekadar berbagi ide. Hubungi saya melalui salah satu saluran di bawah ini.</p>
+                    <div class="contact-item">
+                        <div class="icon"><i class="fas fa-envelope"></i></div>
+                        <div class="text"><strong>Email</strong><br />nurhalizaoct09@gmail.com</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="text"><strong>Lokasi</strong><br />Bandung, Indonesia</div>
+                    </div>
+                    <div style="display:flex;gap:14px;margin-top:20px;">
+                        <a href="https://www.linkedin.com/in/nurhaliza-octaviani-a28663374" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--white);border:1px solid rgba(30,26,24,0.06);color:var(--text-body);transition:var(--transition);box-shadow:var(--shadow-sm);">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.credly.com/users/nurhaliza-octaviani" aria-label="Credly" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--white);border:1px solid rgba(30,26,24,0.06);color:var(--text-body);transition:var(--transition);box-shadow:var(--shadow-sm);">
+                            <img src="https://cdn.simpleicons.org/credly/3D3531" alt="" width="18" height="18" />
+                        </a>
+                        <a href="https://github.com/nrhlizaoct9" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--white);border:1px solid rgba(30,26,24,0.06);color:var(--text-body);transition:var(--transition);box-shadow:var(--shadow-sm);">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.instagram.com/nrhliza.oct9" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--white);border:1px solid rgba(30,26,24,0.06);color:var(--text-body);transition:var(--transition);box-shadow:var(--shadow-sm);">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/62895701175430" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--white);border:1px solid rgba(30,26,24,0.06);color:var(--text-body);transition:var(--transition);box-shadow:var(--shadow-sm);">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form reveal" name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" id="contactForm">
+                    <!-- Netlify -->
+                    <input type="hidden" name="form-name" value="contact" />
+                    
+                    <!-- Honeypot anti-spam -->
+                    <p style="position: absolute; overflow: hidden; clip: rect(0 0 0 0); height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                        <label>Jangan diisi jika Anda manusia: <input name="bot-field" /></label>
+                    </p>
+
+                    <input type="text" name="nama" placeholder="Nama lengkap" required />
+                    <input type="email" name="email" placeholder="Alamat email" required />
+                    <input type="text" name="subjek" placeholder="Subjek" />
+                    <textarea name="pesan" placeholder="Tulis pesan Anda..." required></textarea>
+                    
+                    <button type="submit" class="btn-primary" id="submitBtn">
+                        <i class="fas fa-paper-plane"></i> Kirim Pesan
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <p>
+                &copy; <span id="copyright-year"></span>
+                <a href="https://www.linkedin.com/in/nurhaliza-octaviani-a28663374" target="_blank" rel="noopener noreferrer">
+                    <strong>Nurhaliza Octaviani</strong> 
+                </a>
+                | All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- ===== CERTIFICATE VIEWER ===== -->
+    <div class="certificate-modal" id="certificateModal" role="dialog" aria-modal="true" aria-labelledby="certificateModalTitle">
+        <div class="certificate-modal-content">
+            <div class="certificate-modal-header">
+                <div class="certificate-modal-title" id="certificateModalTitle">Sertifikat</div>
+                <button class="certificate-modal-close" id="certificateModalClose" aria-label="Tutup">&times;</button>
+            </div>
+            <div class="certificate-viewer" id="certificateViewer"></div>
+        </div>
+    </div>
+
+    <!-- ===== MODAL CAROUSEL ===== -->
+    <div class="profile-modal" id="profileModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+
+            <div class="carousel-container" id="carouselContainer">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide">
+                        <img src="image/Nurhaliza.png" alt="Nurhaliza Octaviani" />
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="image/Nurhaliza 1.png" alt="Nurhaliza Octaviani - 1" />
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="image/Nurhaliza 2.png" alt="Nurhaliza Octaviani - 2" />
+                    </div>
+                </div>
+                <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <div class="carousel-dots" id="carouselDots">
+                <span class="active" data-index="0"></span>
+                <span data-index="1"></span>
+                <span data-index="2"></span>
+            </div>
+
+            <div class="modal-name">Nurhaliza Octaviani</div>
+            <!-- <div class="modal-role">Informatics Engineering Student</div> -->
+            <div class="modal-quote">"Fokus pada apa yang bisa dikendalikan hari ini. Hidup bukan tentang mencemaskan esok hari, 
+                melainkan tentang memberikan kinerja terbaik sekarang agar masa depan terbentuk dengan sendirinya."</div>
+        </div>
+    </div>
+
+    <!-- ===== FLOATING BADGE ===== -->
+    <a href="#contact" class="floating-badge">
+        <span class="dot"></span>
+        Open to Work
+    </a>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="script.js"></script>
+</body>
+</html>
